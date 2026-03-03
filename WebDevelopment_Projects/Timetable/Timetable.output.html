@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Class Timetable</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #dcdcdc;
+        }
+
+        .lunch {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h2>CLASS TIMETABLE</h2>
+
+<table>
+
+<tbody><tr>
+    <th>Day</th>
+    <th>Venue</th>
+    <th>9:00-9:50</th>
+    <th>9:50-10:40</th>
+    <th>10:40-11:30</th>
+    <th>11:30-12:20</th>
+    <th>12:20-1:20</th>
+    <th>1:20-2:10</th>
+    <th>2:10-3:00</th>
+    <th>3:00-3:50</th>
+    <th>3:50-4:40</th>
+</tr>
+
+<tr>
+    <td>Mon</td>
+    <td>M-108</td>
+    <td>CD</td>
+    <td>FSD-II</td>
+    <td>CC</td>
+    <td>IPR</td>
+    <td rowspan="6" class="lunch">LUNCH</td>
+    <td colspan="2">FSD II LAB</td>
+    <td></td>
+    <td>LIB</td>
+</tr>
+
+<tr>
+    <td>Tue</td>
+    <td>M-108</td>
+    <td>PE-III</td>
+    <td>CD</td>
+    <td colspan="2">GATE / CC</td>
+    <td colspan="2">PPT</td>
+    <td>ML</td>
+    <td>CNS</td>
+</tr>
+
+<tr>
+    <td>Wed</td>
+    <td>M-108</td>
+    <td>CC</td>
+    <td>ML</td>
+    <td>CNS</td>
+    <td>PE-III</td>
+    <td colspan="3">CC LAB</td>
+    <td>COUNS</td>
+</tr>
+
+<tr>
+    <td>Thu</td>
+    <td>M-108</td>
+    <td colspan="2">OE-III</td>
+    <td>PE-III</td>
+    <td>HMACD</td>
+    <td>ML</td>
+    <td>CNS</td>
+    <td>IPR</td>
+    <td>CD</td>
+</tr>
+
+<tr>
+    <td>Fri</td>
+    <td>M-108</td>
+    <td>FSD-II</td>
+    <td>CNS</td>
+    <td>ML</td>
+    <td>HMMCC</td>
+    <td colspan="2">OE-III</td>
+    <td>PE-III</td>
+    <td>HMMML</td>
+</tr>
+
+<tr>
+    <td>Sat</td>
+    <td>M-302</td>
+    <td colspan="3">CNS LAB</td>
+    <td>HMCNS</td>
+    <td>ML</td>
+    <td>CD</td>
+    <td>CC</td>
+    <td></td>
+</tr>
+
+</tbody></table>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
